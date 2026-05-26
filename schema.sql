@@ -1,0 +1,40 @@
+-- Drop tables if they exist
+DROP TABLE IF EXISTS students;
+DROP TABLE IF EXISTS classes;
+DROP TABLE IF EXISTS teachers;
+DROP TABLE IF EXISTS users;
+
+-- Users Table
+CREATE TABLE users (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  username TEXT UNIQUE NOT NULL,
+  password TEXT NOT NULL, -- SHA-256 Hex Hash
+  role TEXT CHECK(role IN ('admin', 'guru', 'siswa')) NOT NULL,
+  created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+);
+
+-- Teachers Table (Data Guru)
+CREATE TABLE teachers (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  user_id INTEGER REFERENCES users(id) ON DELETE SET NULL,
+  name TEXT NOT NULL,
+  nip TEXT UNIQUE NOT NULL,
+  created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+);
+
+-- Classes Table (Data Kelas)
+CREATE TABLE classes (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  name TEXT UNIQUE NOT NULL,
+  teacher_id INTEGER REFERENCES teachers(id) ON DELETE SET NULL, -- Wali Kelas
+  created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+);
+
+-- Students Table (Data Siswa)
+CREATE TABLE students (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  user_id INTEGER REFERENCES users(id) ON DELETE SET NULL,
+  name TEXT NOT NULL,
+  class_id INTEGER REFERENCES classes(id) ON DELETE SET NULL,
+  created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+);

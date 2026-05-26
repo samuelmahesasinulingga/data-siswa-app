@@ -1,0 +1,17 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/auth/login/route": "app/api/auth/login/route.js",
+  "/api/auth/logout/route": "app/api/auth/logout/route.js",
+  "/api/guru/route": "app/api/guru/route.js",
+  "/api/guru/siswa/route": "app/api/guru/siswa/route.js",
+  "/api/siswa/route": "app/api/siswa/route.js",
+  "/api/kelas/route": "app/api/kelas/route.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/page": "app/page.js",
+  "/login/page": "app/login/page.js",
+  "/dashboard/data-siswa/page": "app/dashboard/data-siswa/page.js",
+  "/dashboard/guru/page": "app/dashboard/guru/page.js",
+  "/dashboard/kelas/page": "app/dashboard/kelas/page.js",
+  "/dashboard/siswa/page": "app/dashboard/siswa/page.js",
+  "/dashboard/page": "app/dashboard/page.js"
+}

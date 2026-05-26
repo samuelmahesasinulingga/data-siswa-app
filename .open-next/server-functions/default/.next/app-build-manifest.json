@@ -1,0 +1,119 @@
+{
+  "pages": {
+    "/_not-found/page": [
+      "static/chunks/webpack-0d07bdc995b72354.js",
+      "static/chunks/4bd1b696-a118b95c31b5e9fb.js",
+      "static/chunks/684-c0b04c39a331c34f.js",
+      "static/chunks/main-app-b46a482e84686e09.js",
+      "static/chunks/app/_not-found/page-0980b2b560a89281.js"
+    ],
+    "/layout": [
+      "static/chunks/webpack-0d07bdc995b72354.js",
+      "static/chunks/4bd1b696-a118b95c31b5e9fb.js",
+      "static/chunks/684-c0b04c39a331c34f.js",
+      "static/chunks/main-app-b46a482e84686e09.js",
+      "static/css/a381714b400dc03e.css",
+      "static/chunks/app/layout-da645d3c318af907.js"
+    ],
+    "/api/auth/login/route": [
+      "static/chunks/webpack-0d07bdc995b72354.js",
+      "static/chunks/4bd1b696-a118b95c31b5e9fb.js",
+      "static/chunks/684-c0b04c39a331c34f.js",
+      "static/chunks/main-app-b46a482e84686e09.js",
+      "static/chunks/app/api/auth/login/route-0b7cce913fa23249.js"
+    ],
+    "/api/auth/logout/route": [
+      "static/chunks/webpack-0d07bdc995b72354.js",
+      "static/chunks/4bd1b696-a118b95c31b5e9fb.js",
+      "static/chunks/684-c0b04c39a331c34f.js",
+      "static/chunks/main-app-b46a482e84686e09.js",
+      "static/chunks/app/api/auth/logout/route-3f40816f53f7b584.js"
+    ],
+    "/api/guru/route": [
+      "static/chunks/webpack-0d07bdc995b72354.js",
+      "static/chunks/4bd1b696-a118b95c31b5e9fb.js",
+      "static/chunks/684-c0b04c39a331c34f.js",
+      "static/chunks/main-app-b46a482e84686e09.js",
+      "static/chunks/app/api/guru/route-d53d85955edb996e.js"
+    ],
+    "/api/guru/siswa/route": [
+      "static/chunks/webpack-0d07bdc995b72354.js",
+      "static/chunks/4bd1b696-a118b95c31b5e9fb.js",
+      "static/chunks/684-c0b04c39a331c34f.js",
+      "static/chunks/main-app-b46a482e84686e09.js",
+      "static/chunks/app/api/guru/siswa/route-424ae37acf237077.js"
+    ],
+    "/api/siswa/route": [
+      "static/chunks/webpack-0d07bdc995b72354.js",
+      "static/chunks/4bd1b696-a118b95c31b5e9fb.js",
+      "static/chunks/684-c0b04c39a331c34f.js",
+      "static/chunks/main-app-b46a482e84686e09.js",
+      "static/chunks/app/api/siswa/route-3b6e96e4ff0bc8f0.js"
+    ],
+    "/api/kelas/route": [
+      "static/chunks/webpack-0d07bdc995b72354.js",
+      "static/chunks/4bd1b696-a118b95c31b5e9fb.js",
+      "static/chunks/684-c0b04c39a331c34f.js",
+      "static/chunks/main-app-b46a482e84686e09.js",
+      "static/chunks/app/api/kelas/route-176b5e58ad036dd6.js"
+    ],
+    "/page": [
+      "static/chunks/webpack-0d07bdc995b72354.js",
+      "static/chunks/4bd1b696-a118b95c31b5e9fb.js",
+      "static/chunks/684-c0b04c39a331c34f.js",
+      "static/chunks/main-app-b46a482e84686e09.js",
+      "static/chunks/app/page-fbead820c8096555.js"
+    ],
+    "/login/page": [
+      "static/chunks/webpack-0d07bdc995b72354.js",
+      "static/chunks/4bd1b696-a118b95c31b5e9fb.js",
+      "static/chunks/684-c0b04c39a331c34f.js",
+      "static/chunks/main-app-b46a482e84686e09.js",
+      "static/chunks/app/login/page-153fac05593f0b2c.js"
+    ],
+    "/dashboard/layout": [
+      "static/chunks/webpack-0d07bdc995b72354.js",
+      "static/chunks/4bd1b696-a118b95c31b5e9fb.js",
+      "static/chunks/684-c0b04c39a331c34f.js",
+      "static/chunks/main-app-b46a482e84686e09.js",
+      "static/chunks/759-e6518b9b46f31da3.js",
+      "static/chunks/app/dashboard/layout-c5c5cdf6caf2c114.js"
+    ],
+    "/dashboard/data-siswa/page": [
+      "static/chunks/webpack-0d07bdc995b72354.js",
+      "static/chunks/4bd1b696-a118b95c31b5e9fb.js",
+      "static/chunks/684-c0b04c39a331c34f.js",
+      "static/chunks/main-app-b46a482e84686e09.js",
+      "static/chunks/app/dashboard/data-siswa/page-653706d04448991f.js"
+    ],
+    "/dashboard/guru/page": [
+      "static/chunks/webpack-0d07bdc995b72354.js",
+      "static/chunks/4bd1b696-a118b95c31b5e9fb.js",
+      "static/chunks/684-c0b04c39a331c34f.js",
+      "static/chunks/main-app-b46a482e84686e09.js",
+      "static/chunks/app/dashboard/guru/page-eab199ad34738d2d.js"
+    ],
+    "/dashboard/kelas/page": [
+      "static/chunks/webpack-0d07bdc995b72354.js",
+      "static/chunks/4bd1b696-a118b95c31b5e9fb.js",
+      "static/chunks/684-c0b04c39a331c34f.js",
+      "static/chunks/main-app-b46a482e84686e09.js",
+      "static/chunks/app/dashboard/kelas/page-32f8ee62aba52cde.js"
+    ],
+    "/dashboard/siswa/page": [
+      "static/chunks/webpack-0d07bdc995b72354.js",
+      "static/chunks/4bd1b696-a118b95c31b5e9fb.js",
+      "static/chunks/684-c0b04c39a331c34f.js",
+      "static/chunks/main-app-b46a482e84686e09.js",
+      "static/chunks/app/dashboard/siswa/page-0417b977b4539a3d.js"
+    ],
+    "/dashboard/page": [
+      "static/chunks/webpack-0d07bdc995b72354.js",
+      "static/chunks/4bd1b696-a118b95c31b5e9fb.js",
+      "static/chunks/684-c0b04c39a331c34f.js",
+      "static/chunks/main-app-b46a482e84686e09.js",
+      "static/chunks/759-e6518b9b46f31da3.js",
+      "static/chunks/app/dashboard/page-85b4ce787e3b40ed.js"
+    ]
+  }
+}
